@@ -48,7 +48,7 @@ public class SecurityAppApplication {
 
 			User user1 = User.builder()
 					.username("user1")
-					.password("user")
+					.password("$2a$10$BVOr7iHOLyifaHkd.tUfDOTuv/SNpb2kKPdnwsKvKobPEwDRwrlI2")
 					.isEnabled(true)
 					.accountNoExpired(true)
 					.accountNoLocked(true)
@@ -58,7 +58,7 @@ public class SecurityAppApplication {
 
 			User user2 = User.builder()
 					.username("user2")
-					.password("user")
+					.password("$2a$10$BVOr7iHOLyifaHkd.tUfDOTuv/SNpb2kKPdnwsKvKobPEwDRwrlI2")
 					.isEnabled(true)
 					.accountNoExpired(true)
 					.accountNoLocked(true)
@@ -68,7 +68,7 @@ public class SecurityAppApplication {
 
 			User user3 = User.builder()
 					.username("user3")
-					.password("user")
+					.password("$2a$10$BVOr7iHOLyifaHkd.tUfDOTuv/SNpb2kKPdnwsKvKobPEwDRwrlI2")
 					.isEnabled(true)
 					.accountNoExpired(true)
 					.accountNoLocked(true)
@@ -78,7 +78,7 @@ public class SecurityAppApplication {
 
 			User user4 = User.builder()
 					.username("user4")
-					.password("user")
+					.password("$2a$10$BVOr7iHOLyifaHkd.tUfDOTuv/SNpb2kKPdnwsKvKobPEwDRwrlI2")
 					.isEnabled(true)
 					.accountNoExpired(true)
 					.accountNoLocked(true)
