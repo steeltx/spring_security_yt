@@ -33,21 +33,31 @@ public class SecurityConfig {
         return NoOpPasswordEncoder.getInstance();
     }
 
+//    @Bean
+//    public SecurityFilterChain securityFilterChain(HttpSecurity httpSecurity) throws Exception {
+//        httpSecurity
+//                .csrf(csrf -> csrf.disable())
+//                .httpBasic(Customizer.withDefaults())
+//                .sessionManagement(session ->
+//                        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
+//                .authorizeHttpRequests(http -> {
+//                    // indicar los rest publicos
+//                    http.requestMatchers(HttpMethod.GET, "/auth/hello").permitAll();
+//                    // indicar los rest privados
+//                    http.requestMatchers(HttpMethod.GET,"/auth/hello-secured").hasAuthority("CREATE");
+//                    // indicar acciones al resto de rest no especificados
+//                    http.anyRequest().denyAll();
+//                });
+//        return httpSecurity.build();
+//    }
+
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity httpSecurity) throws Exception {
         httpSecurity
                 .csrf(csrf -> csrf.disable())
                 .httpBasic(Customizer.withDefaults())
                 .sessionManagement(session ->
-                        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
-                .authorizeHttpRequests(http -> {
-                    // indicar los rest publicos
-                    http.requestMatchers(HttpMethod.GET, "/auth/hello").permitAll();
-                    // indicar los rest privados
-                    http.requestMatchers(HttpMethod.GET,"/auth/hello-secured").hasAuthority("CREATE");
-                    // indicar acciones al resto de rest no especificados
-                    http.anyRequest().authenticated();
-                });
+                        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
         return httpSecurity.build();
     }
 
