@@ -5,7 +5,6 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/auth")
-@PreAuthorize("denyAll()")
 public class TestAuthController {
 
     @GetMapping("/get")
@@ -33,7 +32,7 @@ public class TestAuthController {
     }
 
     @PatchMapping("/patch")
-    @PreAuthorize("hasAuthority('REFACTOR')")
+    @PreAuthorize("hasRole('DEVELOPER') and hasAuthority('REFACTOR')")
     public String helloPatch(){
         return "Hello - Patch";
     }
